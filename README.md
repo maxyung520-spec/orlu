@@ -1,14 +1,14 @@
 # Orlu — Windows AI Agent Workspace
 
-Official public release repository for **Orlu** (Windows x64). *(Source code is maintained in a private repository; this public repository distributes prebuilt Windows releases only.)*
+Official public release repository for **Orlu** (Windows x64). This repository distributes prebuilt Windows releases.
 
 ## 📥 Latest Download / 最新版本下載
 
-- **Latest Release**: **[Orlu v1.0.0 — Download Orlu-Setup-1.0.0.exe](https://github.com/maxyung520-spec/orlu/releases/latest)**
+- **Latest Release**: **[Orlu v1.0.4 — Download Orlu-Setup-1.0.4.exe](https://github.com/maxyung520-spec/orlu/releases/latest)**
 - **Website & Guide**: [https://orluapp.com](https://orluapp.com)
 - **Release History**: [https://github.com/maxyung520-spec/orlu/releases](https://github.com/maxyung520-spec/orlu/releases)
 
-> **Download policy:** Only the latest version (`v1.0.0`) is available for download. Older versions are retired and not hosted.
+> Download the latest version from GitHub Releases.
 
 ## 🚀 How to Install & Update / 安裝與更新方法
 
