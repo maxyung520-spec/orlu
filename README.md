@@ -4,7 +4,7 @@ Official public release repository for **Orlu** (Windows x64). This repository d
 
 ## 📥 Latest Download / 最新版本下載
 
-- **Latest Release**: **[Orlu v1.0.6.1 — Download Orlu-Setup-1.0.6.1.exe](https://github.com/maxyung520-spec/orlu/releases/latest)**
+- **Latest Release**: **[Orlu v1.0.6.2 — Download Orlu-Setup-1.0.6.2.exe](https://github.com/maxyung520-spec/orlu/releases/latest)**
 - **Website & Guide**: [https://orluapp.com](https://orluapp.com)
 - **Release History**: [https://github.com/maxyung520-spec/orlu/releases](https://github.com/maxyung520-spec/orlu/releases)
 
